@@ -6,6 +6,8 @@ Idea 2: Once we have a closed form in the most trivial case, we can conjecture O
 
 Idea 3: Which numbers appear as the multiplicities of a root for a given Cartan Matrices? (It seems like those that appear appear infinitely often (at ever increasing heights), and not all numbers appear, from some testing).
 
+![](https://i.imgur.com/KWytyMU.png)
+
 Idea 4: What does mult(beta) look like if you plot it on an n-dimensional grid? E.g.; if you take a 2x2 cartan matrix, find the multiplicities, and plot them mod2 or mod3 on a plane; does any sort of pattern form?
 
 ![](https://i.imgur.com/sH7HX25.png)
