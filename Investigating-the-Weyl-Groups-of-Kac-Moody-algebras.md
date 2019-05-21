@@ -1,0 +1,1 @@
+Is there a simple description, given a Cartan matrix, of the Weyl group of the associated Kac-Moody algebra?
